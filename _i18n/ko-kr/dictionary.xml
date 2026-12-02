@@ -719,4 +719,6 @@
   <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">NetApp Console 로컬 설치</block>
   <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">재해 복구에 대해 알아보세요</block>
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">NetApp Console 로컬을 시작하려면 <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>을(를) 참조하십시오. 재해 복구 관련 특정 요구 사항은 <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">일반 출시(GA)에서 지원되는 Oracle Database 워크로드</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database 워크로드 지원은 더 이상 미리 보기 상태가 아니며, 이제 NetApp Backup and Recovery에서 정식 버전(GA)으로 제공됩니다.</block>
 </blocks>
