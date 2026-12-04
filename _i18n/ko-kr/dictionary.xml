@@ -683,7 +683,6 @@
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure 중국 북부 3 지역에 호스팅된 볼륨 보호 지원*: 이제 ONTAP 볼륨을 Azure 중국 북부 3 지역(21Vianet)의 Azure Blob 스토리지에 백업할 수 있습니다. 이 지원은 Cloud Volumes ONTAP 및 온프레미스 ONTAP 시스템 모두에 적용됩니다. 상용 Azure 및 Azure Government 지역은 변경되지 않았습니다.</block>
   <block id="07c9285469e0d412a015459c6b074028" category="paragraph">이러한 개선 사항은 볼륨 생성을 지원합니다.</block>
   <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Flex Unified 스토리지 풀에서 볼륨 생성</block>
-  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">볼륨 탐색기에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다. 이를 통해 ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정할 수 있습니다.</block>
   <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">파일 액세스 또는 블록 액세스 중 하나를 선택하십시오. 스토리지 풀에 대용량 볼륨이 활성화된 경우 블록 액세스를 사용할 수 없습니다.</block>
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">볼륨 생성은 페이지를 떠난 후에도 계속 진행됩니다. 생성에 실패하면 Tracker에 실패 내용이 표시됩니다.</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
@@ -732,7 +731,6 @@
   <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*볼륨 스타일*: SAP HANA 데이터, 로그 및 공유 볼륨에는 FlexVol 볼륨을 권장합니다.</block>
   <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 최대 전송 크기*: SAP HANA를 서비스하는 스토리지 VM의 경우 NFS TCP 최대 전송 크기를 262144로 설정하는 것이 좋습니다.</block>
   <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*서브넷 배치*: SAP HANA를 실행하는 EC2 인스턴스를 SAP HANA 볼륨이 저장된 파일 시스템과 동일한 서브넷에 배포하는 것이 좋습니다.</block>
-  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*애플리케이션 일관성 스냅샷*: SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 SAP HANA 데이터 볼륨을 보호하는 것이 좋습니다.</block>
   <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*콜드 데이터 티어링*: 활성 데이터베이스 데이터가 고성능 스토리지에 유지되도록 SAP HANA 데이터, 로그 및 공유 볼륨에 대해 "없음" 티어링 정책을 권장합니다.</block>
   <block id="ca101be566f8341257f265f448aad86e" category="section-title">잘 설계된 아키텍처 분석에서 Kubernetes 워크로드에 대한 새로운 권장 사항</block>
   <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory는 이제 FSx for ONTAP 파일 시스템에 대한 Well-Architected 분석에 다음 Kubernetes 구성을 포함합니다:</block>
@@ -743,5 +741,60 @@
   <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*볼륨 개수*: 파일 시스템의 볼륨 제한에 도달하기 전에 볼륨 수를 줄이는 것이 좋습니다. 이렇게 하면 Kubernetes가 제한에 도달한 후 새 영구 볼륨을 생성할 수 있습니다.</block>
   <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*볼륨 용량 여유 공간*: Kubernetes 영구 볼륨을 지원하는 볼륨의 경우, 볼륨 크기를 조정하는 대신 영구 볼륨 클레임을 확장하거나 Trident _자동 증가 정책_을 사용하는 것이 좋습니다. 80% 임계값은 변경되지 않았습니다.</block>
   <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">FSx for ONTAP 파일 시스템에 대한 모범 사례 권장 사항을 자세히 알아보십시오.</block>
-  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumes 개선 사항</block>
+  <block id="8b61aefca4adb19728c3941192fc8751" category="list-text">*애플리케이션 일관성 스냅샷*: SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 SAP HANA 데이터 볼륨을 보호하는 것이 좋습니다.</block>
+  <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
+  <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정하려면 Volumes Explorer에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다.</block>
+  <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">OCI NetApp 스토리지 서비스에 다음과 같은 개선 사항이 제공됩니다.</block>
+  <block id="c6878699c99ea623e1ac0c9f1cccccb1" category="section-title">OCI NSS 스토리지 풀을 위한 스토리지 VM 생성</block>
+  <block id="b5a2ba70fec927d41da504c1a1b94fa2" category="paragraph">이제 Workload Factory의 리소스 페이지에서 OCI NSS 스토리지 풀용 스토리지 VM을 생성할 수 있습니다. 이름, <block ref="6173aa5206484b5224450952747c7148" prefix=" " category="inline-code"></block> 사용자의 암호, 루트 볼륨 보안 스타일을 입력하고, 선택적으로 태그를 추가합니다. Workload Factory가 스토리지 풀에 대해 읽기 전용 ONTAP 사용자를 생성한 경우, 새 스토리지 VM에 대한 읽기 전용 사용자도 생성합니다. 이 작업에는 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">스토리지 VM을 생성하는 방법을 알아보세요</block>
+  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
+  <block id="d1b7b3559a87769b452b33f8081d1d48" category="section-title">OCI NSS 스토리지 풀 태그 관리</block>
+  <block id="1a0b3a7cd5fe5690d41ef9ddb3e30f0d" category="paragraph">이제 인벤토리에서 OCI NSS 스토리지 풀에 태그를 추가, 편집 및 제거하여 리소스를 분류할 수 있습니다. 이 작업에는 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">스토리지 풀 태그를 관리하는 방법을 알아보십시오</block>
+  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
+  <block id="285aa347cdfcfef9fbe6a32ea31dc8a0" category="section-title">OCI NSS 스토리지 풀에 대한 SSD 용량 조정</block>
+  <block id="3229385b5b16476d500d55bb3f1faa29" category="paragraph">이제 사용량이 임계값을 초과할 때 OCI NSS 스토리지 풀의 SSD 스토리지 용량을 수동으로 늘리거나, 더 이상 용량이 필요하지 않을 때 줄여서 비용을 절감할 수 있습니다. 이 작업에는 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="dcbb4ab71981bd3d5731bf28b78aef20" category="inline-link-macro">스토리지 풀 용량을 조정하는 방법을 알아보세요</block>
+  <block id="8f109fb033a4cee81f43fd01b0632aad" category="paragraph"><block ref="8f109fb033a4cee81f43fd01b0632aad" category="inline-link-macro-rx"></block></block>
+  <block id="6e8ef2300071dcb26790eb7a0a5b34e0" category="section-title">OCI NSS 스토리지 풀을 위한 자동 inode 관리</block>
+  <block id="e4749fd037f25272125ed70aa49f986f" category="paragraph">이제 Workload Factory에서 볼륨의 inode를 자동으로 관리할 수 있으므로 수동으로 모니터링할 필요가 없습니다. Workload Factory는 30분마다 스토리지 풀을 스캔합니다. 자동 inode 관리는 사용자가 설정한 경고 임계값, 임계값 증가 및 증분 증가 값을 기반으로 볼륨당 inode(파일) 수를 허용 한도까지 늘립니다.</block>
+  <block id="2237c48bb016f9ba75d5770e91ec6c4e" category="paragraph">이 기능을 사용하려면 _운영 및 복구_ 권한 정책이 있는 링크와 자격 증명이 필요합니다.</block>
+  <block id="93c331f8f93d3d1cbb29d68c56226852" category="inline-link-macro">자동 inode 관리를 활성화하는 방법을 알아보세요</block>
+  <block id="d98bd023d542c45e8f32da54e35be53c" category="paragraph"><block ref="d98bd023d542c45e8f32da54e35be53c" category="inline-link-macro-rx"></block></block>
+  <block id="120337e726f740d154cd27ef461cb86d" category="section-title">OCI NSS 볼륨 생성, 보기 및 삭제</block>
+  <block id="6afe7dde9c88adcd029c2beb46f9c463" category="paragraph">이제 Workload Factory의 볼륨 탐색기에서 OCI NSS 볼륨을 생성, 조회 및 삭제할 수 있습니다. 볼륨을 생성할 때 스토리지 VM, 볼륨 스타일, 크기, 파일 액세스(NFS, SMB/CIFS 또는 둘 다) 또는 블록 액세스(iSCSI)를 선택하고 스토리지 효율성, 스냅샷 정책 및 계층화 정책을 설정합니다. 볼륨을 열어 세부 정보를 확인하고 마운트 명령을 복사하여 NFS 클라이언트 또는 SMB/CIFS 공유로 볼륨을 마운트할 수 있습니다. 볼륨을 생성하고 삭제하려면 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
+  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">볼륨 상세 정보를 확인하는 방법을 알아보세요</block>
+  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
+  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">마운트 명령어를 보는 방법을 알아보세요</block>
+  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
+  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">볼륨을 삭제하는 방법을 알아보세요</block>
+  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
+  <block id="62057409a56a93a8da19607fa9b0cf4f" category="section-title">OCI NSS 볼륨 설정 및 용량 관리</block>
+  <block id="96e2eb3b4b5377a35140d78085fd028a" category="paragraph">이제 볼륨 탐색기에서 OCI NSS 볼륨에 대한 다음 설정을 관리할 수 있습니다. 이러한 작업을 수행하려면 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*볼륨 설정*: 워크로드 변경, 마운트 지점(접합 경로) 관리, 볼륨 태그 편집, 스토리지 효율성 켜기/끄기 등을 할 수 있습니다.</block>
+  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*볼륨 용량*: 볼륨의 프로비저닝된 크기를 늘리거나 줄이거나, 볼륨 자동 확장을 켜서 볼륨을 최대 크기까지 자동으로 확장합니다.</block>
+  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*스냅샷 정책*: 볼륨에 스냅샷 정책을 할당하거나 제거합니다.</block>
+  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*티어링 정책*: SSD 스토리지 티어와 용량 풀 스토리지 티어 간에 데이터를 이동하는 티어링 정책을 변경합니다.</block>
+  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*NFS 엑스포트 정책*: 어떤 NFS 클라이언트가 볼륨에 액세스할 수 있는지, 그리고 어떤 액세스 권한을 갖는지 제어합니다.</block>
+  <block id="d44f340d404def9855371ff243666f02" category="list-text">*SMB/CIFS 공유*: SMB/CIFS 공유를 생성, 변경 및 삭제하고, 어떤 사용자 및 그룹이 액세스할 수 있는지 제어합니다.</block>
+  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">볼륨 설정을 관리하는 방법을 알아보세요</block>
+  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
+  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">볼륨 용량 관리 방법을 알아보십시오</block>
+  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
+  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">스냅샷 정책을 할당하는 방법을 알아보세요</block>
+  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
+  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">티어링 정책을 변경하는 방법을 알아보세요</block>
+  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
+  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">NFS 내보내기 정책을 관리하는 방법을 알아보세요</block>
+  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
+  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">SMB/CIFS 공유를 관리하는 방법을 알아보세요</block>
+  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
+  <block id="595240e9f1d5741613bd8960c3c06ef8" category="section-title">OCI NSS 볼륨을 복제하고 클론을 분할합니다</block>
+  <block id="0537da1ebe0bdd6ef2203a0072f6e2b6" category="paragraph">이제 OCI NSS 볼륨을 복제하여 사용자에게 운영 데이터에 대한 액세스 권한을 부여하지 않고도 테스트용 읽기/쓰기 복사본을 만들 수 있습니다. 복제본을 독립적인 볼륨으로 만들려면 상위 볼륨에서 분할하십시오. 복제에는 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">볼륨 복제 방법을 알아보세요</block>
+  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
+  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">복제된 볼륨을 분할하는 방법을 알아보세요</block>
+  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
 </blocks>
