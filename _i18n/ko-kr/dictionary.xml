@@ -782,4 +782,6 @@
   <block id="ca360bf819aa6ed4af4c828124853b6b" category="list-text"><block ref="077823e964ad25bac0ad2209b8ceb829" category="inline-link-macro-rx"></block>: 볼륨을 복제하여 사용자에게 운영 데이터에 대한 액세스 권한을 부여하지 않고 테스트용으로 읽기/쓰기 가능한 복사본을 만듭니다.</block>
   <block id="c156cd3e836626a070577265a3143d9c" category="inline-link-macro">클론 분할</block>
   <block id="05bf36e92fdeb03e6664a26a81dbf95c" category="list-text"><block ref="371648013359928572d2f76c016eb17e" category="inline-link-macro-rx"></block>: 복제본을 독립적인 볼륨으로 만들고자 할 때 복제된 볼륨을 상위 볼륨에서 분리합니다.</block>
+  <block id="7478f8f98c41fc2f5747e6f31892fe6f" category="inline-link-macro">랜섬웨어 보호</block>
+  <block id="dd393c5a668acc2e0f5ceb47f158aaeb" category="list-text"><block ref="bf36052d0f58114f977a3ac0188ece24" category="inline-link-macro-rx"></block>: NetApp AI 기반 자율형 랜섬웨어 보호(ARP/AI)를 활성화하여 비정상적인 볼륨 활동을 감지하고, 의심스러운 공격을 검증하고, 스냅샷에서 데이터를 복구할 수 있습니다.</block>
 </blocks>
