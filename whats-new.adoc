@@ -172,7 +172,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 ==== Google Cloud NetApp Volumes 기능 향상
 
-이러한 개선 사항은 볼륨 생성을 지원합니다.
+Workload Factory에 볼륨 생성을 지원하는 다음과 같은 개선 사항이 포함되었습니다.
 
 
 
